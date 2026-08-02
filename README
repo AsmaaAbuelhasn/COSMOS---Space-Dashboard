@@ -1,0 +1,66 @@
+#  Space Explorer
+
+Space Explorer is a responsive web application that allows users to explore space through real-time data from public APIs. The app provides NASA's Astronomy Picture of the Day, upcoming rocket launches, and detailed information about the planets in our solar system.
+
+---
+
+##  Features
+
+-  NASA Astronomy Picture of the Day (APOD)
+-  Upcoming Rocket Launches
+-  Solar System Planets Explorer
+-  Launch date and time formatting
+-  Launch location and provider information
+-  Planet details including:
+  - Diameter
+  - Mass
+  - Gravity
+  - Orbital Period
+  - Mean Radius
+  - Volume
+  - Number of Moons
+  - Description
+-  Fallback image when API images are unavailable
+-  Fully Responsive Design
+-  Modern UI built with Tailwind CSS
+
+---
+
+##  Technologies Used
+
+- HTML5
+- Tailwind CSS
+- JavaScript (ES6)
+- Fetch API
+
+---
+
+## 🔗 APIs Used
+
+### NASA APOD API
+https://api.nasa.gov/
+
+### Launch Library 2 API
+https://thespacedevs.com/llapi
+
+### Solar System OpenData API
+https://solar-system-opendata-
+---
+
+# Project Structure
+
+```
+space-explorer/
+│
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── index.js
+├── images/
+├── screenshots/
+└── README.md
+```
+
+---
+
